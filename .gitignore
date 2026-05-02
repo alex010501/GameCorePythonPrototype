@@ -1,0 +1,6 @@
+.VSCodeCounter
+core/__pycache__
+core/generation/__pycache__
+core/simulation/__pycache__
+data_io/__pycache__
+tools/__pycache__
